@@ -1,0 +1,232 @@
+{
+  "users": [
+    {
+      "id": "S8zqToMVY1Ysbkjl5hBre4ouSWk2",
+      "name": "vinay",
+      "phno": "3333333333",
+      "income": 100000,
+      "savings": 10000,
+      "investments": 30000,
+      "sumExpenses": 74720,
+      "current": 25280
+    },
+    {
+      "id": "tuIqu6KhRGeT6aIHOWJ901wM1293",
+      "name": "vj",
+      "phno": "8989898989",
+      "income": "9999",
+      "savings": "500",
+      "investments": "1000"
+    },
+    {
+      "id": "RRZ7QceNaFdVJpXPLiVG6WlAzwD2",
+      "name": "avinash Reddy",
+      "phno": "8989898989",
+      "income": 1000,
+      "savings": 50,
+      "investments": 550,
+      "sumExpenses": 115,
+      "current": 885
+    },
+    {
+      "id": "eSKbPjWUNShbj80d9bRmbFQqOei2"
+    },
+    {
+      "id": "O3l1uoFokhY3dksIkojjb2maRmf1"
+    },
+    {
+      "id": "rPxzhMfbfXOMzrMPiAzf0lMsMS03"
+    },
+    {
+      "id": "xxEEhD5EBkSesTIAvoIXJ1cxM8a2",
+      "name": "vinay",
+      "phno": "8989898989",
+      "income": "0100",
+      "savings": "01000",
+      "investments": "02000"
+    },
+    {
+      "id": "J1mBE6an7jRrrJpREmKMjIVTFb03",
+      "name": "vvd",
+      "phno": "3434343445",
+      "income": "0300",
+      "savings": "0200",
+      "investments": "020"
+    },
+    {
+      "id": "tFQUKYRWg6XMoaPSWDiRBM8Jdet1",
+      "name": "Rasagnya",
+      "phno": "9999999999",
+      "income": 100000,
+      "savings": 20000,
+      "investments": 80000,
+      "sumExpenses": 50000,
+      "current": 50000
+    }
+  ],
+  "expenses": [
+    {
+      "id": "bbb2",
+      "uid": "RRZ7QceNaFdVJpXPLiVG6WlAzwD2",
+      "amount": 15,
+      "category": "other",
+      "date": "8/29/2025",
+      "time": "1:12:02 PM",
+      "title": "Tea",
+      "note": "Ginger Tea",
+      "customCategory": "Refreshment"
+    },
+    {
+      "id": "ea01",
+      "uid": "tFQUKYRWg6XMoaPSWDiRBM8Jdet1",
+      "amount": 50000,
+      "category": "investment",
+      "date": "8/29/2025",
+      "time": "2:33:06 PM",
+      "title": "gold",
+      "note": ""
+    },
+    {
+      "id": "a471",
+      "uid": "S8zqToMVY1Ysbkjl5hBre4ouSWk2",
+      "amount": 10000,
+      "category": "vacation",
+      "date": "8/29/2025",
+      "time": "4:14:18 PM",
+      "title": "Short-Trip",
+      "note": ""
+    },
+    {
+      "id": "d6f1",
+      "uid": "S8zqToMVY1Ysbkjl5hBre4ouSWk2",
+      "amount": 5000,
+      "category": "grocery",
+      "date": "8/29/2025",
+      "time": "4:15:01 PM",
+      "title": "Items need for cooking",
+      "note": ""
+    },
+    {
+      "id": "9d6b",
+      "uid": "S8zqToMVY1Ysbkjl5hBre4ouSWk2",
+      "amount": 8000,
+      "category": "shopping",
+      "date": "8/29/2025",
+      "time": "4:15:38 PM",
+      "title": "clothes",
+      "note": ""
+    },
+    {
+      "id": "a984",
+      "uid": "S8zqToMVY1Ysbkjl5hBre4ouSWk2",
+      "amount": 3000,
+      "category": "entertainment",
+      "date": "8/29/2025",
+      "time": "4:16:30 PM",
+      "title": "go-carting",
+      "note": ""
+    },
+    {
+      "id": "b207",
+      "uid": "S8zqToMVY1Ysbkjl5hBre4ouSWk2",
+      "amount": 25000,
+      "category": "emi",
+      "date": "8/29/2025",
+      "time": "4:16:46 PM",
+      "title": "bike-emi",
+      "note": ""
+    },
+    {
+      "id": "5e33",
+      "uid": "S8zqToMVY1Ysbkjl5hBre4ouSWk2",
+      "amount": 10000,
+      "category": "investment",
+      "date": "8/29/2025",
+      "time": "4:18:41 PM",
+      "title": "stocks",
+      "note": ""
+    },
+    {
+      "id": "01da",
+      "uid": "S8zqToMVY1Ysbkjl5hBre4ouSWk2",
+      "amount": 2000,
+      "category": "other",
+      "date": "8/30/2025",
+      "time": "4:16:58 PM",
+      "title": "Dress",
+      "note": "",
+      "customCategory": "Gifts"
+    },
+    {
+      "id": "8c4a",
+      "uid": "S8zqToMVY1Ysbkjl5hBre4ouSWk2",
+      "amount": 500,
+      "category": "food",
+      "date": "8/30/2025",
+      "time": "4:17:16 PM",
+      "title": "Lunch",
+      "note": "biryani"
+    },
+    {
+      "id": "d7a3",
+      "uid": "S8zqToMVY1Ysbkjl5hBre4ouSWk2",
+      "amount": 250,
+      "category": "travelling",
+      "date": "8/30/2025",
+      "time": "4:18:13 PM",
+      "title": "office",
+      "note": ""
+    },
+    {
+      "id": "e9e8",
+      "uid": "S8zqToMVY1Ysbkjl5hBre4ouSWk2",
+      "amount": 20,
+      "category": "other",
+      "date": "8/30/2025",
+      "time": "4:18:35 PM",
+      "title": "Tea",
+      "note": "",
+      "customCategory": "Refreshment"
+    },
+    {
+      "id": "38a3",
+      "uid": "S8zqToMVY1Ysbkjl5hBre4ouSWk2",
+      "amount": 500,
+      "category": "entertainment",
+      "date": "8/30/2025",
+      "time": "4:18:50 PM",
+      "title": "Movie",
+      "note": ""
+    },
+    {
+      "id": "5f20",
+      "uid": "S8zqToMVY1Ysbkjl5hBre4ouSWk2",
+      "amount": 10000,
+      "category": "investment",
+      "date": "8/30/2025",
+      "time": "4:19:30 PM",
+      "title": "crypto currency",
+      "note": ""
+    },
+    {
+      "id": "b52e",
+      "uid": "S8zqToMVY1Ysbkjl5hBre4ouSWk2",
+      "amount": 200,
+      "category": "food",
+      "date": "8/30/2025",
+      "time": "7:06:15 PM",
+      "title": "fruits",
+      "note": "Mango"
+    },
+    {
+      "id": "0bb6",
+      "uid": "S8zqToMVY1Ysbkjl5hBre4ouSWk2",
+      "amount": 250,
+      "category": "food",
+      "date": "8/30/2025",
+      "time": "9:59:41 PM",
+      "title": "dinner",
+      "note": ""
+    }
+  ]
+}
