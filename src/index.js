@@ -9,6 +9,10 @@ import { QueryClient, QueryClientProvider } from '@tanstack/react-query';
 export const queryClient=new QueryClient();
 
 const root = ReactDOM.createRoot(document.getElementById('root'));
+
+//format all the components for better readability
+//use prettier or any other formatter
+//handle API error gracefully
 root.render(
   <React.StrictMode>
     <QueryClientProvider client={queryClient}>
@@ -16,6 +20,7 @@ root.render(
       <App />
     </Providers>
     <ToastContainer/>
+    {/* learn how ToastContainer is working without wrapping around APP */}
     </QueryClientProvider>
   </React.StrictMode>
 );

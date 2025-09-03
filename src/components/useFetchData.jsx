@@ -3,6 +3,7 @@ import axios from "axios";
 import { useContext } from "react";
 import { userContext } from "../Providers";
 
+//fetch only the needed data
 export const fetchExpenseData = async (uid) => {
     const response = await axios.get("http://localhost:5000/expenses/")
     const ResponseData = response.data;

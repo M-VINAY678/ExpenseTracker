@@ -7,7 +7,9 @@ import { userContext } from "../Providers";
 import axios from "axios";
 import "./formStyling.css";
 export default function SignUp() {
+    //remove unused variables and imports across the application
     const { uid, setUid } = useContext(userContext);
+    //add better namings for state and Loading
     const [state, setState] = useState({ password: "", email: "" });
     const[loading,setLoading]=useState(false);
     const navigate = useNavigate();
@@ -27,16 +29,20 @@ export default function SignUp() {
     };
     const handleRegister = async (e) => {
         e.preventDefault();
+        //we don't need this
         if(loading)
             return;
         setLoading(true);
         try {
             const userData = await createUserWithEmailAndPassword(auth, state.email, state.password);
+            //use optional chaining to avoid unexpected errors
             const id = userData.user.uid;
             setUid(id);
+            //use atleast one useMutation
             await axios.post("http://localhost:5000/users", { "id": id });
             toast.success("Successfully Registered");
             navigate("/home/profile/", { replace: true });
+            //What if user tries to access login/signup page after logged in
         } catch (error) {
             const friendlyMsg = getErrorMessage(error.code);
             toast.error(friendlyMsg);

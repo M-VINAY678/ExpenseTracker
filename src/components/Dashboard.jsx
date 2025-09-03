@@ -6,8 +6,12 @@ import axios from "axios";
 import Loading from "./Loading";
 import './dashBoradSytling.css';
 export default function Dashboard() {
+    console.log('rerendered');
     const { uid, savings,investments,current } = useContext(userContext);
+    const [count,setCount] = useState(1);
     const fetchExpenseDataInCategoryWise = async () => {
+        //Why expenses of every user?
+        //get data of the required user
         const response = await axios.get("http://localhost:5000/expenses/")
         const ResponseData = response.data;
         const sums = { investment: 0, travelling: 0, food: 0, grocery: 0, shopping: 0, emi: 0, entertainment: 0, vacation: 0, other: 0 };
@@ -25,10 +29,16 @@ export default function Dashboard() {
         return sums
 
     };
+
+    // 2 things
+    // - What happens if the component rerenders for some reason? the api call should not happens
+    // - How do you store the data across renders?
     const { data, isLoading, error } = useQuery({
         queryKey: ["category", uid],
         queryFn: fetchExpenseDataInCategoryWise
     })
+
+    console.log(data)
     if (isLoading) {
         return (
             <>
@@ -99,6 +109,7 @@ export default function Dashboard() {
                     />
                 </div>
             </div>
+            <button onClick={()=>{setCount(count+1)}}>hello</button>
         </>
     );
 }

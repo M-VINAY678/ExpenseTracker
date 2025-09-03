@@ -7,8 +7,8 @@
       "income": 100000,
       "savings": 10000,
       "investments": 30000,
-      "sumExpenses": 85570,
-      "current": 14430
+      "sumExpenses": 85816,
+      "current": 14184
     },
     {
       "id": "tuIqu6KhRGeT6aIHOWJ901wM1293",
@@ -276,6 +276,26 @@
       "date": "9/2/2025",
       "time": "4:24:55 PM",
       "title": "RAM RAJ",
+      "note": ""
+    },
+    {
+      "id": "d94a",
+      "uid": "S8zqToMVY1Ysbkjl5hBre4ouSWk2",
+      "amount": 123,
+      "category": "investment",
+      "date": "9/3/2025",
+      "time": "11:44:08 AM",
+      "title": "123",
+      "note": "123"
+    },
+    {
+      "id": "3d13",
+      "uid": "S8zqToMVY1Ysbkjl5hBre4ouSWk2",
+      "amount": 123,
+      "category": "travelling",
+      "date": "9/3/2025",
+      "time": "11:44:28 AM",
+      "title": "123",
       "note": ""
     }
   ]

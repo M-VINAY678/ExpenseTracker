@@ -19,6 +19,11 @@ export default function Expenses() {
     const [startDate, setStartDate] = useState("");
     const [endDate, setEndDate] = useState("");
     const [filterData, setFilterData] = useState("");
+
+    //Improve readability in the UI
+    //modify this componenst such that
+    //get only neede user data initially
+    //on filters try getting the filtered data directly from the API if possible
     const { uid, current, setCurrent, sumExpenses, setSumExpenses } = useContext(userContext);
     const {data,isLoading,error}=useFetchData("uid",{uid},fetchExpenseData,uid);
     if (isLoading) {

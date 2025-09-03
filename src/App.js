@@ -10,6 +10,10 @@ import Profile from './components/Profile';
 import ProtectedRoute from './components/ProtectedRoute';
 import SignUp from "./components/SignUp"
 import { BrowserRouter, Routes, Route } from "react-router-dom";
+
+//Make the folder structure clean and readable
+//Move NavBar here
+//go over the entire applications and add better namings for variables,components,functions.....(ex : state and loading)
 function App() {
   return (
     <div >
@@ -17,12 +21,14 @@ function App() {
         <Routes>
           <Route path='/' element={<Login />} ></Route>
           <Route path='/login' element={<Login />} ></Route>
+          {/* follow any one naming convention */}
           <Route path='/register' element={<SignUp />} ></Route>
           <Route path="/home" element={
             <ProtectedRoute>
               <Home />
             </ProtectedRoute>
           }>
+            {/* add protection for childs as well for better syntactactical explanation */}
             <Route index element={<Dashboard />} />
             <Route path="profile" element={<Profile />} />
             <Route path="addExpenses" element={<AddExpenses />} />

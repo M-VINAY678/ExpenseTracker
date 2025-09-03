@@ -47,15 +47,18 @@ export default function AddExpenses() {
             "title": title,
             "note": note
         };
+        //in our use case I feel having expenses under users is easier
         await axios.post("http://localhost:5000/expenses", expenseData);
         await axios.patch(`http://localhost:5000/users/${uid}`, {
             sumExpenses: newSumExpenses,
             current: newCurrent
+            //better naming here
         });
         setSumExpenses(newSumExpenses);
         setCurrent(newCurrent);
         
         toast.success("Expense Added");
+        // Do we need to reset them?
         setExpenseAmount("");
         setCategory("");
         setCustomCategory("");
@@ -83,7 +86,7 @@ export default function AddExpenses() {
                             id="category"
                             value={category}
                             onChange={(event) => { setCategory(event.target.value) }}>
-
+                            {/* store in a data structure and iterate over them to display to reduce redundance */}
                             <option value="">Choose the Category</option>
                             <option value="investment">Investment</option>
                             <option value="travelling">Travelling</option>

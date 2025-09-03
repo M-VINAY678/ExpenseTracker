@@ -12,17 +12,20 @@ export default function Login() {
     const navigate = useNavigate();
     const [mail, setMail] = useState("");
     const [password, setPassword] = useState("");
+    //handleLogin
     const login = async (event) => {
         event.preventDefault();
         setLoading(true);
         try {
             const userData = await signInWithEmailAndPassword(auth, mail, password);
             setUid(userData.user.uid);
+            //remove debug logs
             //console.log(userData.user.uid +"  "+userData.user.email);;
             toast.success("Logged In");
             navigate("/home/", { replace: true });
         }
         catch (err) {
+            //do we need this?remove if not
             toast(err.msg);
             switch (err.code) {
                 case "auth/invalid-credential":

@@ -16,6 +16,8 @@ const deleteExpense = async (expenseId, amount) => {
         }
 
     }
+
+// Do we need the params in below function?
 const useDeleteExpense=(expenseId,amount)=>{
   return useMutation({
     mutationFn:deleteExpense

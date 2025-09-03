@@ -3,7 +3,10 @@ import { createContext, useEffect, useState } from "react";
 
 export const userContext = createContext();
 export default function Providers({ children }) {
+    //What provider?? add a better naming
+    //better naming for uid
     const [uid, setUid] = useState("");
+    //remove unwanted code
     //const [email,setEmail] =useState("");
     const [current, setCurrent] = useState(0);
     const [income, setIncome] = useState(0);
@@ -11,6 +14,8 @@ export default function Providers({ children }) {
     const [investments,setInvestments]=useState(0);
     const[savings,setSavings]=useState(0);
     useEffect(() => {
+        console.log("useeffect called");
+        console.log(uid);
         const fetchUser = async () => {
             if (!uid) return;
             try {
@@ -22,6 +27,7 @@ export default function Providers({ children }) {
                 setSavings(Number(res.data.savings)||0);
             } catch (err) {
                 console.error("Failed to fetch user", err);
+                //handle error instead of logging
             }
         };
         fetchUser();
