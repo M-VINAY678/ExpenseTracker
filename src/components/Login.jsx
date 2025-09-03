@@ -4,7 +4,7 @@ import { Link, useNavigate } from "react-router-dom";
 import { auth } from "./firebase";
 import { toast } from "react-toastify";
 import { userContext } from "../Providers";
-
+import "./formStyling.css";
 export default function Login() {
     const { setUid } = useContext(userContext);
     const [error,setError]=useState("");

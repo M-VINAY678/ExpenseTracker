@@ -16,6 +16,7 @@ export default function Providers({ children }) {
             try {
                 const res = await axios.get(`http://localhost:5000/users/${uid}`);
                 setCurrent(Number(res.data.current) || 0);
+                setIncome(Number(res.data.income) || 0);
                 setSumExpenses(Number(res.data.sumExpenses) || 0);
                 setInvestments(Number(res.data.investments) || 0);
                 setSavings(Number(res.data.savings)||0);

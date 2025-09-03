@@ -1,0 +1,22 @@
+.form-container{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 90vh;
+}
+.forms{
+  box-shadow: 0 2px 8px black;
+  width: fit-content;
+  display: flex;
+  flex-direction: column;
+  border:1px solid black;
+  text-align: center;
+  padding: 20px;
+  border-radius: 8px;
+  div{
+    margin: 10px;
+  }
+  button{
+    width: 80px;
+  }
+}

@@ -4,6 +4,7 @@ import { useQuery } from "@tanstack/react-query";
 import { PieChart, BarChart } from '@mui/x-charts';
 import axios from "axios";
 import Loading from "./Loading";
+import './dashBoradSytling.css';
 export default function Dashboard() {
     const { uid, savings,investments,current } = useContext(userContext);
     const fetchExpenseDataInCategoryWise = async () => {

@@ -2,7 +2,7 @@ import axios from "axios";
 import { useContext, useEffect, useState } from "react";
 import { userContext } from "../Providers";
 import { toast } from "react-toastify";
-
+import "./formStyling.css";
 export default function AddExpenses() {
     const { uid, current, setCurrent, sumExpenses, setSumExpenses, income } = useContext(userContext);
     const [expenseAmount, setExpenseAmount] = useState("");
@@ -10,59 +10,65 @@ export default function AddExpenses() {
     const [note, setNote] = useState("");
     const [title, setTitle] = useState("");
     const [customCategory, setCustomCategory] = useState("");
-    useEffect(() => {
-        if (!uid)
-            return;
-        const updatingCurrentAndSumExpenses = async () => {
-            await axios.patch(`http://localhost:5000/users/${uid}`, {
-                "sumExpenses": Number(sumExpenses),
-                "current": Number(current)
-            })
-        }
-        updatingCurrentAndSumExpenses();
-    }, [sumExpenses, current]);
+    const [loading, setLoading] = useState(false);
+    // useEffect(() => {
+    //     if (!uid)
+    //         return;
+    //     const updatingCurrentAndSumExpenses = async () => {
+    //         await axios.patch(`http://localhost:5000/users/${uid}`, {
+    //             "sumExpenses": Number(sumExpenses),
+    //             "current": Number(current)
+    //         })
+    //     }
+    //     updatingCurrentAndSumExpenses();
+    // }, [sumExpenses, current]);
+    
+    
     const addExpenses = async (event) => {
-        event.preventDefault();
-        const now = new Date();
-        const date = now.toLocaleDateString();
-        const time = now.toLocaleTimeString();
+    event.preventDefault();
+    if (loading) return;
+    setLoading(true);
+    
+    try {
         if (Number(expenseAmount) > Number(current)) {
             toast.error("Expense is Greater than Current Amount!!");
+            return;
         }
-        else {
-            //const numberSumExpenses = Number(expenseAmount) + sumExpenses;
-            setSumExpenses(prevSum => {
-                const updatedSum = prevSum + Number(expenseAmount);
-                setCurrent(income - updatedSum);
-                return updatedSum;
-            });
-            // const numberCurrent = income - numberSumExpenses;
-            // setCurrent(numberCurrent);
-            const expenseData = {
-                "uid": uid,
-                "amount": Number(expenseAmount),
-                "category": category,
-                "date": date,
-                "time": time,
-                "title": title,
-                "note": note
-            }
-            if (category === "other") {
-                expenseData.customCategory = customCategory;
-            }
-            await axios.post("http://localhost:5000/expenses",
-                expenseData
-            );
-
-
-            toast.success("Expense Added");
-            setExpenseAmount("");
-            setCategory("");
-            setCustomCategory("");
-            setTitle("");
-            setNote("");
-        }
-    };
+        const newSumExpenses = sumExpenses + Number(expenseAmount);
+        const newCurrent = current - Number(expenseAmount);
+        
+        const now = new Date();
+        const expenseData = {
+            "uid": uid,
+            "amount": Number(expenseAmount),
+            "category": category === "other" ? customCategory : category,
+            "date": now.toLocaleDateString(),
+            "time": now.toLocaleTimeString(),
+            "title": title,
+            "note": note
+        };
+        await axios.post("http://localhost:5000/expenses", expenseData);
+        await axios.patch(`http://localhost:5000/users/${uid}`, {
+            sumExpenses: newSumExpenses,
+            current: newCurrent
+        });
+        setSumExpenses(newSumExpenses);
+        setCurrent(newCurrent);
+        
+        toast.success("Expense Added");
+        setExpenseAmount("");
+        setCategory("");
+        setCustomCategory("");
+        setTitle("");
+        setNote("");
+        
+    } catch (error) {
+        console.error("Error adding expense:", error);
+        toast.error("Failed to add expense");
+    } finally {
+        setLoading(false);
+    }
+};
     return (
         <>
             <div className="form-container">
@@ -125,7 +131,7 @@ export default function AddExpenses() {
                             />
                         </div>
                     </div>
-                    <div><button type="submit">ADD EXPENSE</button></div>
+                    <div><button type="submit" disabled={loading}>ADD EXPENSE</button></div>
                 </form>
             </div >
         </>

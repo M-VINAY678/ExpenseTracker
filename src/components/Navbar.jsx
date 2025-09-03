@@ -3,6 +3,7 @@ import { Link } from "react-router-dom";
 import { auth } from "./firebase";
 import { toast } from "react-toastify";
 import logo from "../logo.png"
+import './navBarStyling.css';
 export default function Navbar() {
     const logout=async()=>{
         try {

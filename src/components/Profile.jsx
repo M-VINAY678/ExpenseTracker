@@ -2,6 +2,7 @@ import axios from "axios";
 import { useContext, useEffect, useState } from "react";
 import { userContext } from "../Providers";
 import { toast } from "react-toastify";
+import "./formStyling.css";
 export default function Profile() {
     const { uid,current,setCurrent,income,setIncome,sumExpenses,setSumExpenses } = useContext(userContext);
     //const [current, setCurrent] = useState(0);

@@ -1,0 +1,14 @@
+.nav-bar{
+  display: flex;
+  gap: 50px;
+  background-color: #fbf2e0;
+  height: 80px;
+  align-items: center;
+  
+  a{
+    text-decoration: none;
+  }
+  img{
+    height: 75px;
+  }
+}

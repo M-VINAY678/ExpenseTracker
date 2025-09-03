@@ -5,6 +5,7 @@ import { toast } from "react-toastify";
 import { Link, replace, useNavigate } from "react-router-dom";
 import { userContext } from "../Providers";
 import axios from "axios";
+import "./formStyling.css";
 export default function SignUp() {
     const { uid, setUid } = useContext(userContext);
     const [state, setState] = useState({ password: "", email: "" });

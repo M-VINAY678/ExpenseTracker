@@ -13,7 +13,7 @@ import ExpandMoreIcon from "@mui/icons-material/ExpandMore";
 import { blue, red } from "@mui/material/colors";
 import Loading from "./Loading";
 import useFetchData,{ fetchExpenseData } from "./useFetchData";
-
+import './expenseStyling.css';
 export default function Expenses() {
     const [category, setCategory] = useState(null);
     const [startDate, setStartDate] = useState("");

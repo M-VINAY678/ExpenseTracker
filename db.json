@@ -3,12 +3,12 @@
     {
       "id": "S8zqToMVY1Ysbkjl5hBre4ouSWk2",
       "name": "vinay",
-      "phno": "3333333333",
+      "phno": "3333333339",
       "income": 100000,
       "savings": 10000,
       "investments": 30000,
-      "sumExpenses": 74720,
-      "current": 25280
+      "sumExpenses": 85570,
+      "current": 14430
     },
     {
       "id": "tuIqu6KhRGeT6aIHOWJ901wM1293",
@@ -61,6 +61,26 @@
       "savings": 20000,
       "investments": 80000,
       "sumExpenses": 50000,
+      "current": 50000
+    },
+    {
+      "id": "F6I9zpLJ2oax3i9rNo6AWtpiA0j2",
+      "name": "bc",
+      "phno": "9999999999",
+      "income": 50000,
+      "savings": 10000,
+      "investments": 10000,
+      "sumExpenses": 0,
+      "current": 50000
+    },
+    {
+      "id": "tobIIN3YfDUKjkuMxTv51DUXimK2",
+      "name": "BCDEV",
+      "phno": "1111111111",
+      "income": 50000,
+      "savings": 10000,
+      "investments": 5000,
+      "sumExpenses": 0,
       "current": 50000
     }
   ],
@@ -219,13 +239,43 @@
       "note": "Mango"
     },
     {
-      "id": "0bb6",
+      "id": "4295",
       "uid": "S8zqToMVY1Ysbkjl5hBre4ouSWk2",
-      "amount": 250,
+      "amount": 100,
       "category": "food",
-      "date": "8/30/2025",
-      "time": "9:59:41 PM",
-      "title": "dinner",
+      "date": "9/2/2025",
+      "time": "3:18:39 PM",
+      "title": "Lunch",
+      "note": "Fried Rice"
+    },
+    {
+      "id": "bf29",
+      "uid": "S8zqToMVY1Ysbkjl5hBre4ouSWk2",
+      "amount": 1000,
+      "category": "investment",
+      "date": "9/2/2025",
+      "time": "3:29:38 PM",
+      "title": "stock",
+      "note": ""
+    },
+    {
+      "id": "51fc",
+      "uid": "S8zqToMVY1Ysbkjl5hBre4ouSWk2",
+      "amount": 5000,
+      "category": "shopping",
+      "date": "9/2/2025",
+      "time": "3:41:42 PM",
+      "title": "Ram Raj",
+      "note": ""
+    },
+    {
+      "id": "1578",
+      "uid": "S8zqToMVY1Ysbkjl5hBre4ouSWk2",
+      "amount": 5000,
+      "category": "shopping",
+      "date": "9/2/2025",
+      "time": "4:24:55 PM",
+      "title": "RAM RAJ",
       "note": ""
     }
   ]
