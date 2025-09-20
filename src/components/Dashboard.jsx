@@ -8,7 +8,6 @@ import './dashBoradSytling.css';
 export default function Dashboard() {
     console.log('rerendered');
     const { uid, savings,investments,current } = useContext(userContext);
-    const [count,setCount] = useState(1);
     const fetchExpenseDataInCategoryWise = async () => {
         //Why expenses of every user?
         //get data of the required user
@@ -109,7 +108,6 @@ export default function Dashboard() {
                     />
                 </div>
             </div>
-            <button onClick={()=>{setCount(count+1)}}>hello</button>
         </>
     );
 }

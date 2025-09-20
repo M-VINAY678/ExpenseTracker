@@ -1,14 +1,22 @@
-.nav-bar{
+.navStyle {
+  position:fixed;
+  width: 100%;
+  left:0;
+  top: 0;
+  background-color: #fbf2e0;
+   z-index: 9999;
+}
+.nav-bar {
   display: flex;
   gap: 50px;
-  background-color: #fbf2e0;
+
   height: 80px;
   align-items: center;
-  
-  a{
+
+  a {
     text-decoration: none;
   }
-  img{
+  img {
     height: 75px;
   }
 }

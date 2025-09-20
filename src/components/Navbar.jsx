@@ -16,7 +16,8 @@ export default function Navbar() {
     }
     return (
         <>
-            <nav className="nav-bar">
+            <div className="navStyle">
+                <nav className="nav-bar">
                 <div><img src={logo} alt="Expense Tracker" /></div>
                 <div><Link to="/home/">DashBoard</Link></div>
                 <div><Link to="/home/addExpenses">Add Expenses</Link></div>
@@ -24,6 +25,7 @@ export default function Navbar() {
                 <div><Link to="/home/profile">Profile</Link></div>
                 <div><button onClick={logout}>LogOut</button></div>
             </nav>
+            </div>
         </>
     );
 }

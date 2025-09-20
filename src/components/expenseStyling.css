@@ -2,13 +2,13 @@
   display: flex;
 }
 .expense-left-container{
-  margin: 50px;
+  margin-top: 75px;
   position: sticky;
   top: 0;
 }
 .expense-right-container{
   flex-grow: 1;
-  margin: 50px;
+  margin-top: 75px;
   padding: 50px;
   overflow: scroll;
   height: 80vh;
