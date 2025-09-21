@@ -1,42 +1,75 @@
-.expense-container{
+.expense-container {
   display: flex;
 }
-.expense-left-container{
+
+.expense-left-container {
   margin-top: 75px;
-  position: sticky;
-  top: 0;
+  padding: 50px;
+  width: 30%;
+  .expense-forms {
+    /* box-shadow: 0 2px 8px black; */
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    border: 1px solid gray;
+    padding: 30px;
+    border-radius: 8px;
+
+    div {
+      margin: 10px;
+      margin-left: 0px;
+    }
+
+    button {
+      width: 200px;
+    }
+  }
+
+  .styleForMoney {
+    font-size: larger;
+
+    span {
+      font-size: 30px;
+    }
+  }
 }
-.expense-right-container{
+
+.expense-right-container {
   flex-grow: 1;
   margin-top: 75px;
   padding: 50px;
   overflow: scroll;
   height: 80vh;
-  div{
+
+  div {
     background-color: white;
     /* margin-bottom: 35px; */
   }
 }
-.accordion-headings{
+
+.accordion-headings {
+
   /* display: flex;
   font-weight: bold;
   font-size: 20px;
   justify-content: space-between; */
-  div{
+  div {
     display: flex;
     /* gap: 50px; */
     justify-content: space-between;
   }
 }
-.accordion-headings span{
-    flex: 1;
+
+.accordion-headings span {
+  flex: 1;
 }
 
-.MuiAccordionSummary-content{
+.MuiAccordionSummary-content {
   padding: 10px;
-  span{
-    flex:1;
+
+  span {
+    flex: 1;
     font-size: 20px;
-    font-family: 'Courier New', Courier, monospace;
+    font-family: "Courier New", Courier, monospace;
   }
 }

@@ -3,6 +3,7 @@ import { Link } from "react-router-dom";
 import { auth } from "./firebase";
 import { toast } from "react-toastify";
 import logo from "../logo.png"
+import { Card, CardContent, Typography, Grid } from "@mui/material";
 // create a seperate folder for images
 import './navBarStyling.css';
 export default function Navbar() {
@@ -23,7 +24,45 @@ export default function Navbar() {
                 <div><Link to="/home/addExpenses">Add Expenses</Link></div>
                 <div><Link to="/home/expenses">Expenses</Link></div>
                 <div><Link to="/home/profile">Profile</Link></div>
-                <div><button onClick={logout}>LogOut</button></div>
+                <div onClick={logout}> LogOut </div>
+                {/* <Grid container spacing={3} justifyContent="center" sx={{ mt: 10 }}>
+                            <Grid item  >
+                              <Card
+                                sx={{
+                                  backgroundColor: "#4caf50",
+                                  color: "white",
+                                  borderRadius: 3,
+                                  boxShadow: 4,
+                                }}
+                              >
+                                <CardContent>
+                                  <Typography  gutterBottom>
+                                    Balance
+                                  </Typography>
+                                  <Typography >₹25,000</Typography>
+                                </CardContent>
+                              </Card>
+                            </Grid>
+                
+                            
+                            <Grid item xs={12} sm={6} md={4}>
+                              <Card
+                                sx={{
+                                  backgroundColor: "#f44336",
+                                  color: "white",
+                                  borderRadius: 3,
+                                  boxShadow: 4,
+                                }}
+                              >
+                                <CardContent>
+                                  <Typography variant="h6" gutterBottom>
+                                    Total Expenses
+                                  </Typography>
+                                  <Typography variant="h4">₹10,500</Typography>
+                                </CardContent>
+                              </Card>
+                            </Grid>
+                          </Grid> */}
             </nav>
             </div>
         </>

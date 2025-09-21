@@ -9,12 +9,14 @@
 .nav-bar {
   display: flex;
   gap: 50px;
-
+  font-size: larger;
   height: 80px;
   align-items: center;
-
+  text-decoration: none;
   a {
     text-decoration: none;
+    color: black;
+    
   }
   img {
     height: 75px;

@@ -3,12 +3,12 @@
     {
       "id": "S8zqToMVY1Ysbkjl5hBre4ouSWk2",
       "name": "vinay",
-      "phno": "3333333339",
+      "phno": "3333333333",
       "income": 100000,
       "savings": 10000,
       "investments": 30000,
-      "sumExpenses": 85816,
-      "current": 14184
+      "sumExpenses": 89816,
+      "current": 10184
     },
     {
       "id": "tuIqu6KhRGeT6aIHOWJ901wM1293",
@@ -296,6 +296,36 @@
       "date": "9/3/2025",
       "time": "11:44:28 AM",
       "title": "123",
+      "note": ""
+    },
+    {
+      "id": "143d",
+      "uid": "S8zqToMVY1Ysbkjl5hBre4ouSWk2",
+      "amount": 1000,
+      "category": "grocery",
+      "date": "9/20/2025",
+      "time": "11:42:17 PM",
+      "title": "Dmart",
+      "note": ""
+    },
+    {
+      "id": "e266",
+      "uid": "S8zqToMVY1Ysbkjl5hBre4ouSWk2",
+      "amount": 1000,
+      "category": "shopping",
+      "date": "9/21/2025",
+      "time": "3:30:11 PM",
+      "title": "shirt",
+      "note": ""
+    },
+    {
+      "id": "e623",
+      "uid": "S8zqToMVY1Ysbkjl5hBre4ouSWk2",
+      "amount": 2000,
+      "category": "food",
+      "date": "9/21/2025",
+      "time": "3:31:37 PM",
+      "title": "",
       "note": ""
     }
   ]

@@ -1,0 +1,28 @@
+.profile-form-container{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.profile-forms{
+  /* box-shadow: 0 2px 8px black; */
+  margin-top: 150px;
+  width: 50%;
+  display: flex;
+  flex-direction: column;
+  border:1px solid gray;
+  text-align: center;
+  padding: 30px;
+  border-radius: 8px;
+  div{
+    margin: 10px;
+  }
+  button{
+    width: 200px;
+  }
+}
+.styleForMoney{
+  font-size: larger;
+  span{
+    font-size: 30px;
+  }
+}
